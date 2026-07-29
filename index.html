@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <h2>Task Manager</h2>
+    </div>
+    <div class="nav-right">
+      <span id="adminLabel">Admin</span>
+      <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-card">
+        <h3 id="totalTasks">0</h3>
+        <p>Total Tasks</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="completedTasks">0</h3>
+        <p>Completed</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="pendingTasks">0</h3>
+        <p>Pending</p>
+      </div>
+    </div>
+
+    <!-- Add Task -->
+    <div class="card add-task-card">
+      <h3>Add New Task</h3>
+      <div class="add-form">
+        <select id="taskTitle">
+          <option value="">Select Task Title</option>
+          <option value="Prepare Daily Report">Prepare Daily Report</option>
+          <option value="Update Client Database">Update Client Database</option>
+          <option value="Code Review">Code Review</option>
+          <option value="Fix Bug in Module">Fix Bug in Module</option>
+          <option value="Team Meeting">Team Meeting</option>
+          <option value="Write Documentation">Write Documentation</option>
+          <option value="Deploy Application">Deploy Application</option>
+          <option value="Test New Feature">Test New Feature</option>
+        </select>
+        <button onclick="addTask()" class="btn-primary">Add Task</button>
+      </div>
+    </div>
+
+    <!-- Task List -->
+    <div class="card">
+      <h3>All Tasks</h3>
+      <div id="taskList" class="task-list">
+        <!-- Tasks will appear here -->
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html> 
